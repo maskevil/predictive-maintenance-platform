@@ -28,6 +28,3 @@ npm install && node server.js
 # 前端
 cd compressor-frontend
 npm install && npm run dev
-```
-
-访问 http://localhost:5173
